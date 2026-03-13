@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — BioLab</title>
+    <link rel="icon" type="image/png" href="images/site/beakerlogo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-section">
+                <a href="index.html" class="logo-home-link" aria-label="Go to BioLab home page">
+                    <img src="images/site/beaker.gif" alt="BioLab Logo" class="logo-img" id="siteLogo">
+                </a>
+                <div class="logo">
+                    <h1 data-content-key="SITE_NAME">example lab</h1>
+                </div>
+            </div>
+            <button class="hamburger-menu" id="hamburgerMenu" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <a href="about.html" class="nav-link">About</a>
+                <a href="publications.html" class="nav-link">Publications</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="research.html" class="nav-link">Research</a>
+                <a href="members.html" class="nav-link">Lab Members</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="nav-link theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">☾</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section about-section">
+        <div class="container">
+            <div class="section-grid about-page-layout">
+                <div class="section-content about-page-content">
+                    <h2 class="section-title" data-content-key="PAGE_TITLE">About Our Lab</h2>
+                    <p class="section-text" data-content-key="SECTION_TEXT_1">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                    <p class="section-text" data-content-key="SECTION_TEXT_2">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                    </p>
+                    <p class="section-text">
+                        Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-content-key="STAT_PUBLICATIONS">45+</h3>
+                            <p class="stat-label">Publications</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-content-key="STAT_TEAM">12</h3>
+                            <p class="stat-label">Team Members</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-content-key="STAT_PROJECTS">8</h3>
+                            <p class="stat-label">Active Projects</p>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="about-photo-slot" aria-label="Lab photo">
+                    <img src="images/site/placeholder_lab_group.jpg" alt="Lab group photo" class="about-photo-image">
+                </aside>
+                </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-content-key="FOOTER">University of Excellence | Department of Biology</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

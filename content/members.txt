@@ -1,0 +1,101 @@
+SITE_NAME: Gornalusse Lab
+FOOTER: University of Excellence | Department of Biology
+PAGE_TITLE: Lab Members
+
+MEMBER_1_NAME: Dr. Aurelia Voss
+MEMBER_1_PHOTO: images/members/german.jpg
+MEMBER_1_ROLE: Principal Investigator
+MEMBER_1_PRONOUNS: She/Her
+MEMBER_1_BIO: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus et netus.
+MEMBER_1_HEADING_1: Research Focus
+MEMBER_1_TEXT_1: Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.
+MEMBER_1_HEADING_2: Education & Training
+MEMBER_1_TEXT_2: PhD, Universitas Exemplaris (2012) | Postdoctoral Fellow, Institut Europaeus (2012-2015)
+MEMBER_1_HEADING_3: Selected Honors
+MEMBER_1_TEXT_3: Praemium Nationale (2019) | Fellowship Magna (2017)
+MEMBER_1_EMAIL: a.voss@university.edu
+
+MEMBER_2_NAME: Dr. Matteo Fiori
+MEMBER_2_PHOTO: images/members/rachel.jpg
+MEMBER_2_ROLE: Postdoctoral Researcher
+MEMBER_2_PRONOUNS: He/Him
+MEMBER_2_BIO: Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam nisi ut aliquid commodi.
+MEMBER_2_HEADING_1: Research Focus
+MEMBER_2_TEXT_1: Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.
+MEMBER_2_HEADING_2: Education & Training
+MEMBER_2_TEXT_2: PhD, Universitas Cantabrigiensis (2019) | MSc, Universitas Cantabrigiensis (2015)
+MEMBER_2_HEADING_3: Publications
+MEMBER_2_TEXT_3: 8 peer-reviewed publications in various journals.
+MEMBER_2_EMAIL: m.fiori@university.edu
+
+MEMBER_3_NAME: Dr. Signe Lindqvist
+MEMBER_3_PHOTO: images/members/baolin.jpg
+MEMBER_3_ROLE: Research Scientist
+MEMBER_3_PRONOUNS: She/Her
+MEMBER_3_BIO: Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.
+MEMBER_3_HEADING_1: Research Focus
+MEMBER_3_TEXT_1: At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti.
+MEMBER_3_HEADING_2: Education & Training
+MEMBER_3_TEXT_2: PhD, Universitas Upsaliensis (2017) | Specialized Training, Laboratorium Europaeum (2017-2019)
+MEMBER_3_HEADING_3: Technical Expertise
+MEMBER_3_TEXT_3: Microscopia Confocalis | Super-resolution | Imago Analysis | 3D Reconstruction
+MEMBER_3_EMAIL: s.lindqvist@university.edu
+
+MEMBER_4_NAME: Elena Vasquez
+MEMBER_4_PHOTO: images/members/carly.jpg
+MEMBER_4_ROLE: Graduate Student
+MEMBER_4_PRONOUNS: She/Her
+MEMBER_4_BIO: Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit.
+MEMBER_4_HEADING_1: Research Project
+MEMBER_4_TEXT_1: Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates.
+MEMBER_4_HEADING_2: Education
+MEMBER_4_TEXT_2: BSc, Universitas (2023) | Currently: MSc Candidate, expected graduation 2025
+MEMBER_4_HEADING_3: Accomplishments
+MEMBER_4_TEXT_3: First author on submitted manuscript | Conference poster presentations | Teaching assistant
+MEMBER_4_EMAIL: e.vasquez@university.edu
+
+MEMBER_5_NAME: Kasper Holmgren
+MEMBER_5_PHOTO: images/members/ayan.jpg
+MEMBER_5_ROLE: Graduate Student
+MEMBER_5_PRONOUNS: He/Him
+MEMBER_5_BIO: Itaque earum rerum hic tenetur a sapiente delectus ut aut reiciendis voluptatibus maiores alias consequatur.
+MEMBER_5_HEADING_1: Research Project
+MEMBER_5_TEXT_1: Nam libero tempore cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat.
+MEMBER_5_HEADING_2: Education
+MEMBER_5_TEXT_2: BSc, Universitas (2022) | Currently: MSc Candidate, expected graduation 2025
+MEMBER_5_HEADING_3: Technical Skills
+MEMBER_5_TEXT_3: Python | R | Machine Learning | Statistical Analysis | Linux | Database Management
+MEMBER_5_EMAIL: k.holmgren@university.edu
+
+MEMBER_6_NAME: Dr. Noor Hadid
+MEMBER_6_PHOTO: images/members/sami.jpg
+MEMBER_6_ROLE: Lab Manager
+MEMBER_6_PRONOUNS: She/Her
+MEMBER_6_BIO: Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+MEMBER_6_HEADING_1: Role & Responsibilities
+MEMBER_6_TEXT_1: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+MEMBER_6_HEADING_2: Education & Training
+MEMBER_6_TEXT_2: PhD, Universitas (2015) | Laboratory Management Certification (2018)
+MEMBER_6_HEADING_3: Expertise
+MEMBER_6_TEXT_3: Lab Safety | Equipment Management | Quality Control | Administrative Operations
+MEMBER_6_EMAIL: n.hadid@university.edu
+
+MEMBER_7_NAME: Dr. Noor Hadid
+MEMBER_7_PHOTO: images/members/sami.jpg
+MEMBER_7_ROLE: Lab Manager
+MEMBER_7_PRONOUNS: She/Her
+MEMBER_7_BIO: Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+MEMBER_7_HEADING_1: Role & Responsibilities
+MEMBER_7_TEXT_1: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+MEMBER_7_HEADING_2: Education & Training
+MEMBER_7_TEXT_2: PhD, Universitas (2015) | Laboratory Management Certification (2018)
+MEMBER_7_HEADING_3: Expertise
+MEMBER_7_TEXT_3: Lab Safety | Equipment Management | Quality Control | Administrative Operations
+MEMBER_7_EMAIL: n.hadid@university.edu
+
+ALUMNI_TITLE: Alumni
+ALUMNI_1: Dr. Lorem Ipsum, Postdoc (2019-2022) — Universitas Magna
+ALUMNI_2: Dr. Dolor Amet, PhD (2020) — Industria Therapeutica
+ALUMNI_3: Dr. Consectetur Elit, Postdoc (2018-2021) — Scientia Vitae
+ALUMNI_4: Dr. Adipiscing Sed, PhD (2022) — Institutum Latum
+ALUMNI_5: Dr. example (example)

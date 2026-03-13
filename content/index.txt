@@ -1,0 +1,7 @@
+SITE_NAME: Gornalusse Lab
+PAGE_TITLE: home
+SECTION_TITLE: Our Lab
+SECTION_TEXT: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+FOOTER: Universitas Excellentia | Departmentum Scientiae
+BANNER_CAPTION_1: bevo cells
+BANNER_CAPTION_2: found this on the internet

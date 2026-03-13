@@ -1,0 +1,157 @@
+SITE_NAME: Gornalusse Lab
+FOOTER: University of Excellence | Department of Biology
+PAGE_TITLE: Publications
+
+PUB_1_YEAR: 2025
+PUB_1_TITLE: Extracellular vesicles from human semen induce unique tolerogenic phenotypes in vaginal dendritic cells and regulatory T lymphocytes
+PUB_1_AUTHORS: Paktinat S, Gravett MG, Tobey C, Kirby A, Horner W, Shaffer R, Fialkow M, Nguyen NP, Gornalusse GG, Kalatehjari M, Hughes SM, Hladik F, Vojtech L
+PUB_1_JOURNAL: Front Immunol
+PUB_1_DETAIL: 2025, 16:1564002
+PUB_1_LINK: https://pubmed.ncbi.nlm.nih.gov/40421022/
+
+PUB_2_YEAR: 2025
+PUB_2_TITLE: The intestinal interferon system and specialized enterocytes as putative drivers of HIV latency
+PUB_2_AUTHORS: Creighton RL, Hughes SM, Hladik F, Gornalusse GG
+PUB_2_JOURNAL: Front Immunol
+PUB_2_DETAIL: 2025, 16:1589752 (Review)
+PUB_2_LINK: https://pubmed.ncbi.nlm.nih.gov/40438119/
+
+PUB_3_YEAR: 2025
+PUB_3_TITLE: NF-κB dependent gene expression and plasma IL-1β, TNFα and GCSF drive transcriptomic diversity and CD4:CD8 ratio in people with HIV on ART
+PUB_3_AUTHORS: Wang Y, Gornalusse GG, Siegel DA, Barbehenn A, Hoh R, Martin J, Hecht F, Pilcher C, Semenova L, Murdoch DM, Margolis DM, Levy CN, Jerome KR, Rudin CD, Hladik F, Deeks SG, Lee SA, Browne EP
+PUB_3_JOURNAL: bioRxiv [Preprint]
+PUB_3_DETAIL: 2025 Feb 14
+PUB_3_LINK: https://pubmed.ncbi.nlm.nih.gov/39990376/
+
+PUB_4_YEAR: 2024
+PUB_4_TITLE: Observational study of effects of HIV acquisition and antiretroviral treatment on biomarkers of systemic immune activation
+PUB_4_AUTHORS: Kosmider E, Wallner J, Gervassi A, Bender Ignacio RA, Pinto-Santini D, Gornalusse G, Pandey U, Hladik F, Edlefsen PT, Lama JR, Duerr AC, Frenkel LM
+PUB_4_JOURNAL: PLoS One
+PUB_4_DETAIL: 2024, 19(7):e0288895
+PUB_4_LINK: https://pubmed.ncbi.nlm.nih.gov/38976697/
+
+PUB_5_YEAR: 2023
+PUB_5_TITLE: A cohort-based study of host gene expression: tumor suppressor and innate immune/inflammatory pathways associated with the HIV reservoir size
+PUB_5_AUTHORS: Dwivedi AK, Gornalusse GG, Siegel DA, Barbehenn A, Thanh C, Hoh R, Hobbs KS, Pan T, Gibson EA, Martin J, Hecht F, Pilcher C, Milush J, Busch MP, Stone M, Huang ML, Reppetti J, Vo PM, Levy CN, Roychoudhury P, Jerome KR, Hladik F, Henrich TJ, Deeks SG, Lee SA
+PUB_5_JOURNAL: PLoS Pathog
+PUB_5_DETAIL: 2023, 19(11):e1011114
+PUB_5_LINK: https://pubmed.ncbi.nlm.nih.gov/38019897/
+
+PUB_6_YEAR: 2023
+PUB_6_TITLE: Men who inject opioids exhibit altered tRNA-Gly-GCC isoforms in semen
+PUB_6_AUTHORS: Gornalusse G, Spengler RM, Sandford E, Kim Y, Levy C, Tewari M, Hladik F, Vojtech L
+PUB_6_JOURNAL: Mol Hum Reprod
+PUB_6_DETAIL: 2023, 29(3):gaad003
+PUB_6_LINK: https://pubmed.ncbi.nlm.nih.gov/36661332/
+
+PUB_7_YEAR: 2022
+PUB_7_TITLE: HSV-2 Infection Enhances Zika Virus Infection of Primary Genital Epithelial Cells Independently of the Known Zika Virus Receptor AXL
+PUB_7_AUTHORS: Gornalusse GG, Zhang M, Wang R, Rwigamba E, Kirby AC, Fialkow M, Nance E, Hladik F, Vojtech L
+PUB_7_JOURNAL: Front Microbiol
+PUB_7_DETAIL: 2022, 12:825049
+PUB_7_LINK: https://pubmed.ncbi.nlm.nih.gov/35126336/
+
+PUB_8_YEAR: 2022
+PUB_8_TITLE: Ascending Reproductive Tract Infection in Pig-Tailed Macaques Inoculated with Mycoplasma genitalium
+PUB_8_AUTHORS: Aguila LKT, Patton DL, Gornalusse GG, Vojtech LN, Murnane RD, Wood GE
+PUB_8_JOURNAL: Infect Immun
+PUB_8_DETAIL: 2022, 90(6):e0013122
+PUB_8_LINK: https://pubmed.ncbi.nlm.nih.gov/35583346/
+
+PUB_9_YEAR: 2022
+PUB_9_TITLE: Innate immune regulation in HIV latency models
+PUB_9_AUTHORS: Olson RM, Gornalusse G, Whitmore LS, Newhouse D, Tisoncik-Go J, Smith E, Ochsenbauer C, Hladik F, Gale M Jr
+PUB_9_JOURNAL: Retrovirology
+PUB_9_DETAIL: 2022, 19(1):15
+PUB_9_LINK: https://pubmed.ncbi.nlm.nih.gov/35804422/
+
+PUB_10_YEAR: 2022
+PUB_10_TITLE: Dynamic immune markers predict HIV acquisition and augment associations with sociobehavioral factors for HIV exposure
+PUB_10_AUTHORS: Bender Ignacio RA, Dasgupta S, Valdez R, Pandey U, Pasalar S, Alfaro R, Hladik F, Gornalusse G, Lama JR, Duerr A
+PUB_10_JOURNAL: iScience
+PUB_10_DETAIL: 2022, 25(12):105632
+PUB_10_LINK: https://pubmed.ncbi.nlm.nih.gov/36483014/
+
+PUB_11_YEAR: 2021
+PUB_11_TITLE: Buprenorphine Increases HIV-1 Infection In Vitro but Does Not Reactivate HIV-1 from Latency
+PUB_11_AUTHORS: Gornalusse GG, Vojtech LN, Levy CN, Hughes SM, Kim Y, Valdez R, Pandey U, Ochsenbauer C, Astronomo R, McElrath J, Hladik F
+PUB_11_JOURNAL: Viruses
+PUB_11_DETAIL: 2021, 13(8):1472
+PUB_11_LINK: https://pubmed.ncbi.nlm.nih.gov/34452338/
+
+PUB_12_YEAR: 2020
+PUB_12_TITLE: Mechanisms of Endogenous HIV-1 Reactivation by Endocervical Epithelial Cells
+PUB_12_AUTHORS: Gornalusse GG, Valdez R, Fenkart G, Vojtech L, Fleming LM, Pandey U, Hughes SM, Levy CN, Dela Cruz EJ, Calienes FL, Kirby AC, Fialkow MF, Lentz GM, Wagoner J, Jing L, Koelle DM, Polyak SJ, Fredricks DN, McElrath MJ, Wald A, Hladik F
+PUB_12_JOURNAL: J Virol
+PUB_12_DETAIL: 2020, 94(9):e01904-19
+PUB_12_LINK: https://pubmed.ncbi.nlm.nih.gov/32051273/
+
+PUB_13_YEAR: 2020
+PUB_13_TITLE: Potent Restriction of Sexual Zika Virus Infection by the Lipid Fraction of Extracellular Vesicles in Semen
+PUB_13_AUTHORS: Wang R, Gornalusse GG, Kim Y, Pandey U, Hladik F, Vojtech L
+PUB_13_JOURNAL: Front Microbiol
+PUB_13_DETAIL: 2020, 11:574054
+PUB_13_LINK: https://pubmed.ncbi.nlm.nih.gov/33133043/
+
+PUB_14_YEAR: 2017
+PUB_14_TITLE: HLA-E-expressing pluripotent stem cells escape allogeneic responses and lysis by NK cells
+PUB_14_AUTHORS: Gornalusse GG, Hirata RK, Funk SE, Riolobos L, Lopes VS, Manske G, Prunkard D, Colunga AG, Hanafi LA, Clegg DO, Turtle C, Russell DW
+PUB_14_JOURNAL: Nat Biotechnol
+PUB_14_DETAIL: 2017, 35(8):765-772
+PUB_14_LINK: https://pubmed.ncbi.nlm.nih.gov/28504668/
+
+PUB_15_YEAR: 2016
+PUB_15_TITLE: Silent IL2RG Gene Editing in Human Pluripotent Stem Cells
+PUB_15_AUTHORS: Li LB, Ma C, Awong G, Kennedy M, Gornalusse G, Keller G, Kaufman DS, Russell DW
+PUB_15_JOURNAL: Mol Ther
+PUB_15_DETAIL: 2016, 24(3):582-91
+PUB_15_LINK: https://pubmed.ncbi.nlm.nih.gov/26444081/
+
+PUB_16_YEAR: 2015
+PUB_16_TITLE: Epigenetic mechanisms, T-cell activation, and CCR5 genetics interact to regulate T-cell expression of CCR5, the major HIV-1 coreceptor
+PUB_16_AUTHORS: Gornalusse GG, Mummidi S, Gaitan AA, Jimenez F, Ramsuran V, Picton A, Rogers K, Manoharan MS, Avadhanam N, Murthy KK, Martinez H, Molano Murillo A, Chykarenko ZA, Hutt R, Daskalakis D, Shostakovich-Koretskaya L, Abdool Karim S, Martin JN, Deeks SG, Hecht F, Sinclair E, Clark RA, Okulicz J, Valentine FT, Martinson N, Tiemessen CT, Ndung'u T, Hunt PW, He W, Ahuja SK
+PUB_16_JOURNAL: Proc Natl Acad Sci U S A
+PUB_16_DETAIL: 2015, 112(34):E4762-71
+PUB_16_LINK: https://pubmed.ncbi.nlm.nih.gov/26307764/
+
+PUB_17_YEAR: 2013
+PUB_17_TITLE: HLA engineering of human pluripotent stem cells
+PUB_17_AUTHORS: Riolobos L, Hirata RK, Turtle CJ, Wang PR, Gornalusse GG, Zavajlevski M, Riddell SR, Russell DW
+PUB_17_JOURNAL: Mol Ther
+PUB_17_DETAIL: 2013, 21(6):1232-41
+PUB_17_LINK: https://pubmed.ncbi.nlm.nih.gov/23629003/
+
+PUB_18_YEAR: 2009
+PUB_18_TITLE: CCL3L Copy number variation and the co-evolution of primate and viral genomes
+PUB_18_AUTHORS: Gornalusse G, Mummidi S, He W, Silvestri G, Bamshad M, Ahuja SK
+PUB_18_JOURNAL: PLoS Genet
+PUB_18_DETAIL: 2009, 5(1):e1000359
+PUB_18_LINK: https://pubmed.ncbi.nlm.nih.gov/19180232/
+
+PUB_19_YEAR: 2009
+PUB_19_TITLE: Combinatorial content of CCL3L and CCL4L gene copy numbers influence HIV-AIDS susceptibility in Ukrainian children
+PUB_19_AUTHORS: Shostakovich-Koretskaya L, Catano G, Chykarenko ZA, He W, Gornalusse G, Mummidi S, Sanchez R, Dolan MJ, Ahuja SS, Clark RA, Kulkarni H, Ahuja SK
+PUB_19_JOURNAL: AIDS
+PUB_19_DETAIL: 2009, 23(6):679-88
+PUB_19_LINK: https://pubmed.ncbi.nlm.nih.gov/19279442/
+
+PUB_20_YEAR: 2009
+PUB_20_TITLE: Losartan exerts renoprotection through NAD(P)H oxidase downregulation in a renovascular model of hypertension
+PUB_20_AUTHORS: Polizio AH, Balestrasse KB, Gornalusse GG, Gorzalczany SB, Santa-Cruz DM, Yannarelli GG, Peña C, Tomaro ML
+PUB_20_JOURNAL: Regul Pept
+PUB_20_DETAIL: 2009, 156(1-3):28-33
+PUB_20_LINK: https://pubmed.ncbi.nlm.nih.gov/19445972/
+
+PUB_21_YEAR: 2004
+PUB_21_TITLE: Synthesis and characterization of a chimeric peptide derived from fasciculin that inhibits acetylcholinesterase
+PUB_21_AUTHORS: Falkenstein RJ, Gornalusse GG, Peña C
+PUB_21_JOURNAL: J Pept Sci
+PUB_21_DETAIL: 2004, 10(6):342-9
+PUB_21_LINK: https://pubmed.ncbi.nlm.nih.gov/15214439/
+
+PUB_22_YEAR: 2005
+PUB_22_TITLE: Lorem and characterization of a chimeric peptide derived from fasciculin that inhibits acetylcholinesterase
+PUB_22_AUTHORS: Falkenstein RJ, Gornalusse GG, Peña C
+PUB_22_JOURNAL: J Pept Sci
+PUB_22_DETAIL: 2004, 10(6):342-9
+PUB_22_LINK: https://pubmed.ncbi.nlm.nih.gov/15214439/
