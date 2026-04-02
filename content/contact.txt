@@ -1,12 +1,12 @@
-SITE_NAME: Gornalusse Lab
+﻿SITE_NAME: Gornalusse Lab
 FOOTER: University of Excellence | Department of Biology
 PAGE_TITLE: Contact
 
 CONTACT_LOCATION_HEADING: Location
-CONTACT_LAB_NAME: BioLab
+CONTACT_LAB_NAME: Gornalusse Lab
 CONTACT_ADDRESS_1: Department of Biology
 CONTACT_ADDRESS_2: University Research Center
 CONTACT_ADDRESS_3: Building B, Room 302
 CONTACT_ADDRESS_4: University Avenue, City, State 12345
 CONTACT_EMAIL_HEADING: Email
-CONTACT_EMAIL: biolab@university.edu
+CONTACT_EMAIL: gornalusselab@university.edu

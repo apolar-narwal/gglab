@@ -15,18 +15,18 @@ MEMBER_1_HEADING_3: Selected Honors
 MEMBER_1_TEXT_3: Praemium Nationale (2019) | Fellowship Magna (2017)
 MEMBER_1_EMAIL: a.voss@university.edu
 
-MEMBER_2_NAME: Dr. Matteo Fiori
+MEMBER_2_NAME: Dr. Rachel Creighton
 MEMBER_2_PHOTO: images/members/rachel.jpg
-MEMBER_2_ROLE: Postdoctoral Researcher
-MEMBER_2_PRONOUNS: He/Him
+MEMBER_2_ROLE: Rachel Racheler
+MEMBER_2_PRONOUNS: rachel/rachel
 MEMBER_2_BIO: Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam nisi ut aliquid commodi.
 MEMBER_2_HEADING_1: Research Focus
 MEMBER_2_TEXT_1: Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.
 MEMBER_2_HEADING_2: Education & Training
-MEMBER_2_TEXT_2: PhD, Universitas Cantabrigiensis (2019) | MSc, Universitas Cantabrigiensis (2015)
+MEMBER_2_TEXT_2: PhD, University of Rachel (2020) | MsC, University of Creighton (2020)
 MEMBER_2_HEADING_3: Publications
-MEMBER_2_TEXT_3: 8 peer-reviewed publications in various journals.
-MEMBER_2_EMAIL: m.fiori@university.edu
+MEMBER_2_TEXT_3: 1000 peer-reviewed publications in various journals.
+MEMBER_2_EMAIL: rlp30@uw.edu
 
 MEMBER_3_NAME: Dr. Signe Lindqvist
 MEMBER_3_PHOTO: images/members/baolin.jpg
