@@ -11,8 +11,6 @@ MEMBER_1_HEADING_1: Research Focus
 MEMBER_1_TEXT_1: Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.
 MEMBER_1_HEADING_2: Education & Training
 MEMBER_1_TEXT_2: PhD, Universitas Exemplaris (2012) | Postdoctoral Fellow, Institut Europaeus (2012-2015)
-MEMBER_1_HEADING_3: Selected Honors
-MEMBER_1_TEXT_3: Praemium Nationale (2019) | Fellowship Magna (2017)
 MEMBER_1_EMAIL: a.voss@university.edu
 
 MEMBER_2_NAME: Dr. Rachel Creighton
@@ -23,9 +21,6 @@ MEMBER_2_BIO: Ut enim ad minima veniam, quis nostrum exercitationem ullam corpor
 MEMBER_2_HEADING_1: Research Focus
 MEMBER_2_TEXT_1: Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.
 MEMBER_2_HEADING_2: Education & Training
-MEMBER_2_TEXT_2: PhD, University of Rachel (2020) | MsC, University of Creighton (2020)
-MEMBER_2_HEADING_3: Publications
-MEMBER_2_TEXT_3: 1000 peer-reviewed publications in various journals.
 MEMBER_2_EMAIL: rlp30@uw.edu
 
 MEMBER_3_NAME: Dr. Signe Lindqvist
@@ -37,8 +32,6 @@ MEMBER_3_HEADING_1: Research Focus
 MEMBER_3_TEXT_1: At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti.
 MEMBER_3_HEADING_2: Education & Training
 MEMBER_3_TEXT_2: PhD, Universitas Upsaliensis (2017) | Specialized Training, Laboratorium Europaeum (2017-2019)
-MEMBER_3_HEADING_3: Technical Expertise
-MEMBER_3_TEXT_3: Microscopia Confocalis | Super-resolution | Imago Analysis | 3D Reconstruction
 MEMBER_3_EMAIL: s.lindqvist@university.edu
 
 MEMBER_4_NAME: Elena Vasquez
@@ -50,22 +43,17 @@ MEMBER_4_HEADING_1: Research Project
 MEMBER_4_TEXT_1: Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates.
 MEMBER_4_HEADING_2: Education
 MEMBER_4_TEXT_2: BSc, Universitas (2023) | Currently: MSc Candidate, expected graduation 2025
-MEMBER_4_HEADING_3: Accomplishments
-MEMBER_4_TEXT_3: First author on submitted manuscript | Conference poster presentations | Teaching assistant
 MEMBER_4_EMAIL: e.vasquez@university.edu
 
-MEMBER_5_NAME: Kasper Holmgren
+MEMBER_5_NAME: Ayan Porwal
 MEMBER_5_PHOTO: images/members/ayan.jpg
-MEMBER_5_ROLE: Graduate Student
+MEMBER_5_ROLE: Undergraduate Assistant
 MEMBER_5_PRONOUNS: He/Him
 MEMBER_5_BIO: Itaque earum rerum hic tenetur a sapiente delectus ut aut reiciendis voluptatibus maiores alias consequatur.
-MEMBER_5_HEADING_1: Research Project
-MEMBER_5_TEXT_1: Nam libero tempore cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat.
+MEMBER_5_HEADING_1: Research Focus
+MEMBER_5_TEXT_1: Assisting with 
 MEMBER_5_HEADING_2: Education
-MEMBER_5_TEXT_2: BSc, Universitas (2022) | Currently: MSc Candidate, expected graduation 2025
-MEMBER_5_HEADING_3: Technical Skills
-MEMBER_5_TEXT_3: Python | R | Machine Learning | Statistical Analysis | Linux | Database Management
-MEMBER_5_EMAIL: k.holmgren@university.edu
+MEMBER_5_EMAIL: ayanpo@uw.edu
 
 MEMBER_6_NAME: Dr. Noor Hadid
 MEMBER_6_PHOTO: images/members/sami.jpg
@@ -76,8 +64,6 @@ MEMBER_6_HEADING_1: Role & Responsibilities
 MEMBER_6_TEXT_1: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 MEMBER_6_HEADING_2: Education & Training
 MEMBER_6_TEXT_2: PhD, Universitas (2015) | Laboratory Management Certification (2018)
-MEMBER_6_HEADING_3: Expertise
-MEMBER_6_TEXT_3: Lab Safety | Equipment Management | Quality Control | Administrative Operations
 MEMBER_6_EMAIL: n.hadid@university.edu
 
 MEMBER_7_NAME: Dr. Noor Hadid
@@ -89,8 +75,6 @@ MEMBER_7_HEADING_1: Role & Responsibilities
 MEMBER_7_TEXT_1: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 MEMBER_7_HEADING_2: Education & Training
 MEMBER_7_TEXT_2: PhD, Universitas (2015) | Laboratory Management Certification (2018)
-MEMBER_7_HEADING_3: Expertise
-MEMBER_7_TEXT_3: Lab Safety | Equipment Management | Quality Control | Administrative Operations
 MEMBER_7_EMAIL: n.hadid@university.edu
 
 ALUMNI_TITLE: Alumni
